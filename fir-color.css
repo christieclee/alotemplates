@@ -21,16 +21,6 @@
  } 
 
 
-#es {   
- --hmain: 74, 97, 110;
---haccent: 191, 166, 125;
---bg-image: url(https://i.postimg.cc/02nyy6vx/cullenh4.png);
- } 
- 
- #es .fir-image:after, #ds .fir-image2:after { 
-    background-size: cover;
-    background-position: -10px 00px;
- } 
 
  
 #jl {
@@ -64,7 +54,17 @@
     background-size: cover;
     background-position: -50px 00px;
  } 
- 
+
+#pv {   
+--hmain:217, 143, 76;
+--haccent: 207, 112, 115; 
+--bg-image: url(https://i.postimg.cc/FFWHhMtw/26.png);
+ } 
+
+  #pv .fir-image:after, #pv .fir-image2:after { 
+    background-size: cover;
+    background-position: -50px 00px;
+ } 
 
   #rc { 
     --hmain: 119, 67, 92;
@@ -88,17 +88,6 @@
      background-position: -70px 00px;
  }
 
-#td {
---hmain: 131, 31, 39;
---haccent: 101, 113, 91;
---bg-image: url(https://i.postimg.cc/GhfyDx1m/29.png);
-}
-
-
-  #td .fir-image:after, #td .fir-image2:after { 
-    background-size: cover;
-     background-position: -60px 00px;
- }
   #wm {
   --hmain:106, 150, 168;
 --haccent: 204, 176, 124; 
@@ -134,17 +123,17 @@
      background-position: -40px 00px;
  } 
 
-  #es {   
+#es {   
  --hmain: 74, 97, 110;
 --haccent: 191, 166, 125;
---bg-image: url(https://i.postimg.cc/XJ2qDmTj/08b.png);
+--bg-image: url(https://i.postimg.cc/02nyy6vx/cullenh4.png);
  } 
  
- #es .fir-image:after, #es .fir-image2:after{ 
+ #es .fir-image:after, #ds .fir-image2:after { 
     background-size: cover;
-    background-position: -40px 00px;
+    background-position: -10px 00px;
  } 
- 
+
 
    #mj { 
 --hmain: 195, 120, 85;
