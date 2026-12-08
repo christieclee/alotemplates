@@ -238,6 +238,10 @@ content: '\e92b';
 --haccent: 204, 176, 124; 
 } 
 
+ #wick { 
+--hmain: 138, 60, 40;
+} 
+
  #yusuf { 
  --haccent: 183, 65, 45; 
 --hmain:201, 143, 91;
